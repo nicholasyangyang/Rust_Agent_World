@@ -1,0 +1,13 @@
+{
+    "relays": [
+        "wss://relay.damus.io",
+        "wss://nostr.oxtr.dev",
+        "wss://nostr-pub.wellorder.net",
+        "wss://relay.primal.net"
+    ],
+    "sock_path": "~/.agent/sock",
+    "key_path": "~/.agent/key.json",
+    "db_path": "~/.agent/contacts.db",
+    "proxy": "127.0.0.1:7890",
+    "debug": false
+}
